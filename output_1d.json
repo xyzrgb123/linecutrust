@@ -1,0 +1,94 @@
+{
+  "status": "ok",
+  "stocks_used": 2,
+  "utilization_percent": 66.7,
+  "trim": 10.0,
+  "kerf": 4.0,
+  "unplaced_parts": [],
+  "offcuts": [
+    {
+      "stock_index": 1,
+      "stock_id": "Profil_3000",
+      "start": 1130.0,
+      "length": 1860.0
+    }
+  ],
+  "layouts": [
+    {
+      "stock_index": 0,
+      "stock_id": "Profil_3000",
+      "length": 3000.0,
+      "cuts": [
+        {
+          "part_id": "х6",
+          "start": 10.0,
+          "length": 600.0
+        },
+        {
+          "part_id": "х5",
+          "start": 614.0,
+          "length": 500.0
+        },
+        {
+          "part_id": "х5",
+          "start": 1118.0,
+          "length": 500.0
+        },
+        {
+          "part_id": "х5",
+          "start": 1622.0,
+          "length": 500.0
+        },
+        {
+          "part_id": "х4",
+          "start": 2126.0,
+          "length": 400.0
+        },
+        {
+          "part_id": "х4",
+          "start": 2530.0,
+          "length": 400.0
+        }
+      ],
+      "remainder_length": 60.0
+    },
+    {
+      "stock_index": 1,
+      "stock_id": "Profil_3000",
+      "length": 3000.0,
+      "cuts": [
+        {
+          "part_id": "х3",
+          "start": 10.0,
+          "length": 300.0
+        },
+        {
+          "part_id": "х2",
+          "start": 314.0,
+          "length": 200.0
+        },
+        {
+          "part_id": "х2",
+          "start": 518.0,
+          "length": 200.0
+        },
+        {
+          "part_id": "х2",
+          "start": 722.0,
+          "length": 200.0
+        },
+        {
+          "part_id": "х1",
+          "start": 926.0,
+          "length": 100.0
+        },
+        {
+          "part_id": "х1",
+          "start": 1030.0,
+          "length": 100.0
+        }
+      ],
+      "remainder_length": 1860.0
+    }
+  ]
+}

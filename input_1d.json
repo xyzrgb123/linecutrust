@@ -1,0 +1,14 @@
+{
+  "settings": { "kerf": 4.0, "trim": 10.0, "min_offcut_length": 300.0 },
+  "stocks": [
+    { "id": "Profil_3000", "length": 3000.0, "cost": 100.0 }
+  ],
+  "parts": [
+    { "id": "х1", "length": 100, "quantity": 2 },
+    { "id": "х2", "length": 200, "quantity": 3 },
+    { "id": "х3", "length": 300, "quantity": 1 },
+    { "id": "х4", "length": 400, "quantity": 2 },
+    { "id": "х5", "length": 500, "quantity": 3 },
+    { "id": "х6", "length": 600, "quantity": 1 }
+  ]
+}
